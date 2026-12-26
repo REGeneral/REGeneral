@@ -1,18 +1,10 @@
-## Security Researcher – Automation Detection & Abuse Prevention
+## Anti-bot Researcher – Automation Detection & Abuse Prevention
 
-I focus on analyzing automated traffic and studying techniques used in bot mitigation systems.
+You can find me on Discord or X.
 
-My work explores:
-```
-Browser fingerprint consistency
-HTTP protocol anomalies
-Automation framework detection
-Authentication flow analysis
-Abuse and fraud prevention systems  
-```
+X: https://x.com/hendrvxx
+Discord: hendrvxx
 
-## Research Interests
-Bot detection systems  
-Fraud prevention infrastructure  
-Browser fingerprinting  
-Automation framework analysis
+I also write blogs about my findings:
+
+Blog: https://hendrvx.bearblog.dev/
